@@ -1,19 +1,22 @@
 <template>
-  <img alt="Vue logo" src="./assets/logo.png">
-  <HelloWorld msg="Welcome to Your Vue.js App"/>
+<h2 v-once>{{name}}</h2>
+<button @click="name = 'Bad man'">Change Name</button>
+<h2 v-pre>{{ name }}</h2>
 </template>
 
 <script>
-import HelloWorld from './components/HelloWorld.vue'
+ export default {
+ name: 'App',
+ data() {
+return {
+  name:'Dan'
+}
+ },
+methods: {
 
-export default {
-  name: 'App',
-  components: {
-    HelloWorld
-  }
+ },
 }
 </script>
-
 <style>
 #app {
   font-family: Avenir, Helvetica, Arial, sans-serif;
